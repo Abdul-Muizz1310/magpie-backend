@@ -14,20 +14,20 @@ dependencies = [
     "beautifulsoup4>=4.15.0",
     "cssselect>=1.6.0",
     "fastapi>=0.165.0",
-    "httpx>=0.28.1",
-    "langfuse>=5.2.0,<6",
+    "httpx>=0.29.0",
+    "langfuse>=5.3.0,<6",
     "parsel>=1.12.1",
-    "playwright>=1.65.2",
+    "playwright>=1.65.3",
     "procrastinate>=3.12.0",
     "prometheus-fastapi-instrumentator>=8.1.0",
     "psycopg[binary]>=3.3.9",
     "pydantic>=2.14.4",
     "pyjwt[crypto]>=2.15.1",
-    "pyyaml>=6.0.3",
+    "pyyaml>=6.0.4",
     "scrapy>=2.20.0",
     "slowquery-detective[fastapi,postgres]>=0.2.1,<0.3",
     "sqlalchemy[asyncio]>=2.1.9",
-    "uvicorn>=0.54.0",
+    "uvicorn>=0.55.0",
 ]
 
 [project.scripts]
@@ -36,7 +36,7 @@ magpie-heal = "magpie.healer.run:main"
 magpie-eval = "magpie.evals.cli:main"
 
 [build-system]
-requires = ["uv_build>=0.13.9,<1.0.0"]
+requires = ["uv_build>=0.13.12,<1.0.0"]
 build-backend = "uv_build"
 
 [dependency-groups]
@@ -44,14 +44,14 @@ dev = [
     "aiosqlite>=0.22.1",
     "lxml-stubs>=0.5.1",
     "mypy>=2.4.1",
-    "opentelemetry-sdk>=1.45.2",
+    "opentelemetry-sdk>=1.45.3",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
     "ruff>=0.17.6",
     "testcontainers[postgres]>=4.15.0",
     "types-beautifulsoup4>=4.12.0.20250516",
-    "types-pyyaml>=6.0.12.20261113",
+    "types-pyyaml>=6.0.12.20261122",
 ]
 
 [tool.ruff]
